@@ -223,7 +223,16 @@ const displayConversion: DisplayConversionType = (features: CatalogFeature): Cat
     '中学校': pattern2,
     '大学': pattern2,
     '下水道施設': pattern2,
-    '自転車保管所': pattern2,
+    '自転車保管所': {
+      'name':'名称',
+      'address':'住所',
+      'telephoneNumber':'電話番号',
+      'referenceObject':'参照先',
+      'note':'備考',
+      'availableDate':'利用可能日',
+      'startTime':'開始時刻',
+      'endTime':'終了時刻',
+    },
     '消防署・消防出張所': pattern2,
     '消防屯所': pattern2,
     '指定収集袋取扱店一覧': {
