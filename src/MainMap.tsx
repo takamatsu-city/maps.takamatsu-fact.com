@@ -191,7 +191,7 @@ const MainMap: React.FC<Props> = (props) => {
         if (!map.getSource(SOURCES.OKUGAI_KOUKOKU_ID)) {
           map.addSource(SOURCES.OKUGAI_KOUKOKU_ID, {
             type: 'vector',
-            url: `https://tileserver.geolonia.com/takamatsu-okugaikoukoku_v0_2/tiles.json?key=YOUR-API-KEY`
+            url: `https://tileserver.geolonia.com/takamatsu-okugaikoukoku_v0_3/tiles.json?key=YOUR-API-KEY`
           });
         }
 
